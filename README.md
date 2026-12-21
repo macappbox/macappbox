@@ -31,17 +31,17 @@ MacAppBox（苹果软件盒子）是一个面向 macOS 用户的软件项目与�
 
 | App | 定位 | 版本 | 系统要求 |
 |-----|------|------|----------|
-| **LaunchBox** | Launchpad 风格启动台 | — | macOS 14+ |
-| **WallHome** | 动态视频壁纸 | v0.1.3 | macOS 12+ |
-| **MacCleanBox** | 系统清理与优化 | v1.0.3 | macOS 14+ |
-| **LookAnyway** | 智能护眼休息提醒 | v1.5.0 | macOS 13+ |
-| **MathOCR** | 公式截图识别转 LaTeX | v1.1.0 | macOS 12+ |
-| **SoundPort** | 按应用音量与多设备输出音频控制台 | v1.0.0 | — |
-| **MacTTPlayer** | 支持千千静听皮肤的音乐播放器 | v0.1.1 | — |
-| **简看 CAD** | 轻量 DWG/DXF 看图与测量 | v0.1.0 | macOS 13+ |
-| **IPTVBox** | IPTV 直播播放器 | v1.0.0 | — |
-| **BatteryBox** | 电池健康度查询与充电限制 | v1.2 | — |
-| **RadioBox** | 中国电台在线收听 | v1.0.0 | macOS 14+ |
+| **[LaunchBox](https://www.macappbox.com/a/launchbox.html)** | Launchpad 风格启动台 | — | macOS 14+ |
+| **[WallHome](https://www.macappbox.com/a/wallhome.html)** | 动态视频壁纸 | v0.1.3 | macOS 12+ |
+| **[MacCleanBox](https://www.macappbox.com/a/maccleanbox.html)** | 系统清理与优化 | v1.0.3 | macOS 14+ |
+| **[LookAnyway](https://www.macappbox.com/a/lookanyway.html)** | 智能护眼休息提醒 | v1.5.0 | macOS 13+ |
+| **[MathOCR](https://www.macappbox.com/a/mathocr.html)** | 公式截图识别转 LaTeX | v1.1.0 | macOS 12+ |
+| **[SoundPort](https://www.macappbox.com/a/soundport.html)** | 按应用音量与多设备输出音频控制台 | v1.0.0 | — |
+| **[MacTTPlayer](https://www.macappbox.com/a/macttplayer.html)** | 支持千千静听皮肤的音乐播放器 | v0.1.1 | — |
+| **[简看 CAD](https://www.macappbox.com/a/cadviewer.html)** | 轻量 DWG/DXF 看图与测量 | v0.1.0 | macOS 13+ |
+| **[IPTVBox](https://www.macappbox.com/a/iptvbox.html)** | IPTV 直播播放器 | v1.0.0 | — |
+| **[BatteryBox](https://www.macappbox.com/a/batterybox.html)** | 电池健康度查询与充电限制 | v1.2 | — |
+| **[RadioBox](https://www.macappbox.com/a/radiobox.html)** | 中国电台在线收听 | v1.0.0 | macOS 14+ |
 
 ### 焦点 App：LaunchBox — 把启动台，做成你喜欢的样子
 
